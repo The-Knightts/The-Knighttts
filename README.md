@@ -28,8 +28,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=The-Knighttts&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=The-Knighttts&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=The-Knightts&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=The-Knightts&theme=tokyonight" />
 </p>
 
 ---
