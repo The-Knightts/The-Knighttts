@@ -1,31 +1,48 @@
-<h1 align="center">Hi 👋, I'm Kuber Surve</h1>
-<h3 align="center">🚀 BE IT Student | MERN Developer | AI Enthusiast</h3>
+<h1 align="center">⚔️ Kuber Surve</h1>
+<h3 align="center">🚀 MERN Developer | AI Enthusiast | BE IT Student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI+Enthusiast;Building+Smart+Projects...&center=true&width=500&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com?lines=Building+Smart+Systems;AI+%2B+Web+Developer;Always+Learning...&center=true&width=500&height=50">
 </p>
 
 ---
 
-### 💫 About Me
+## 🧠 About Me
 
-* 🔭 Currently working on **AI + Heatmap Projects (JanSaakshi)**
-* 🌱 Learning **Flutter & Advanced React**
-* 💡 Interested in **AI, Smart City Systems & Maps**
-* 📍 Based in **Mumbai, India**
-
----
-
-### 🛠️ Tech Stack
-
-* 💻 Languages: JavaScript, Python, Java, C++
-* 🌐 Web: React, Node.js, Express, Tailwind
-* 🗄️ Database: MongoDB
-* ⚙️ Tools: Git, Postman, VS Code
+* 🎓 BE in Information Technology
+* 🔭 Currently building: **AI + Heatmap Systems (JanSaakshi)**
+* 🌱 Learning: **Flutter & Advanced React**
+* 💡 Focus: Real-world impactful projects
+* 📍 Location: Mumbai, India
 
 ---
 
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
+
+💻 **Languages**
+`JavaScript` `Python` `Java` `C` `C++`
+
+🌐 **Web Development**
+`React` `Node.js` `Express` `Tailwind`
+
+🗄️ **Database**
+`MongoDB`
+
+⚙️ **Tools**
+`Git` `Postman` `VS Code`
+
+---
+
+## 🚀 Projects
+
+* 🗺️ **JanSaakshi** → Smart city heatmap & citizen data system
+* 🛒 **Knights Store** → E-commerce built using Vite
+* 🧠 **AI Content Generator** → Generates content using AI
+* 🥬 **SwiftMart** → Connects shopkeepers & customers
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=The-Knightts&show_icons=true&theme=tokyonight" />
@@ -34,22 +51,10 @@
 
 ---
 
-### 🔥 Top Projects
-
-* 🗺️ **JanSaakshi** – Smart city heatmap & citizen reporting system
-* 🛒 **Knights Store** – E-commerce website using Vite
-* 🧠 **AI Content Generator** – AI-powered text generation project
-
----
-
-### 🌐 Connect With Me
+## 🌐 Connect With Me
 
 * 💼 LinkedIn: https://www.linkedin.com/in/kuber-surve-6493b4287/
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=The-Knighttts&color=blue" />
-</p>
-
-⭐ From **Kuber Surve**
+<p align="center">⚡ "Code. Build. Improve. Repeat."</p>
